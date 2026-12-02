@@ -1,0 +1,805 @@
+
+/* =========================================
+   VAULTWISH ACADEMY
+   Premium Website Design
+========================================= */
+
+/* 1. GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+
+/* 2. GLOBAL SETTINGS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --primary: #7047eb;
+  --primary-dark: #4f2ac4;
+  --secondary: #a78bfa;
+  --dark: #101126;
+  --dark-light: #191a35;
+  --text: #25263b;
+  --muted: #77788e;
+  --light: #f7f6fc;
+  --white: #ffffff;
+  --border: #e9e6f3;
+  --gradient: linear-gradient(135deg, #7047eb, #a78bfa);
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+section {
+  padding: 100px 8%;
+  scroll-margin-top: 90px;
+}
+
+section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 25px;
+}
+
+
+/* 3. HEADER AND NAVIGATION */
+header {
+  width: 100%;
+  min-height: 85px;
+  padding: 18px 8%;
+  background: rgba(16, 17, 38, 0.97);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(15px);
+}
+
+header p {
+  color: var(--white);
+  font-family: 'Outfit', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+header nav a {
+  color: #d9d5eb;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+header nav a:hover {
+  color: var(--secondary);
+}
+
+
+/* 4. HOME / HERO SECTION */
+#home {
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(167, 139, 250, 0.25), transparent 30%),
+    radial-gradient(circle at 15% 85%, rgba(112, 71, 235, 0.2), transparent 35%),
+    linear-gradient(135deg, #101126, #21164b);
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  right: -100px;
+  top: 100px;
+  box-shadow:
+    0 0 0 35px rgba(255, 255, 255, 0.025),
+    0 0 0 70px rgba(255, 255, 255, 0.02);
+}
+
+#home h1 {
+  max-width: 850px;
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(42px, 7vw, 76px);
+  font-weight: 800;
+  line-height: 1.12;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+#home p {
+  max-width: 750px;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #d6d1ed;
+  margin-bottom: 35px;
+  position: relative;
+  z-index: 1;
+}
+
+#home a {
+  display: inline-block;
+  padding: 15px 34px;
+  background: var(--gradient);
+  color: var(--white);
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(112, 71, 235, 0.35);
+  position: relative;
+  z-index: 1;
+}
+
+#home a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(112, 71, 235, 0.45);
+}
+
+
+/* 5. ABOUT US SECTION */
+#aboutus {
+  background: var(--white);
+}
+
+#aboutus > p:first-child {
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+#aboutus > h2 {
+  margin-bottom: 35px;
+}
+
+#aboutus label {
+  display: block;
+  font-family: 'Outfit', sans-serif;
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-top: 35px;
+  margin-bottom: 10px;
+}
+
+#aboutus > p:not(:first-child) {
+  max-width: 1000px;
+  color: var(--muted);
+  line-height: 2;
+  white-space: pre-line;
+}
+
+#aboutus aside {
+  margin-top: 55px;
+  padding: 40px;
+  background: #f6f3ff;
+  border: 1px solid #e8e0ff;
+  border-radius: 18px;
+}
+
+#aboutus aside h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+  color: var(--dark);
+  margin-bottom: 15px;
+}
+
+#aboutus aside p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+#aboutus aside ol {
+  padding-left: 25px;
+}
+
+#aboutus aside ol li {
+  padding: 12px 0;
+  padding-left: 5px;
+  color: var(--text);
+  line-height: 1.8;
+}
+
+#aboutus aside ol li::marker {
+  color: var(--primary);
+  font-weight: 800;
+}
+
+#aboutus aside ul {
+  margin-top: 20px;
+  list-style: none;
+  background: var(--white);
+  border-left: 4px solid var(--primary);
+  padding: 18px 20px;
+  border-radius: 8px;
+}
+
+#aboutus aside ul li {
+  font-weight: 700;
+  color: var(--dark);
+}
+
+
+/* 6. COURSES SECTION */
+#ourcourses {
+  background: #f5f3fc;
+}
+
+#ourcourses h2 {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+#ourcourses ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  list-style: none;
+}
+
+#ourcourses li {
+  min-height: 190px;
+  padding: 30px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+  box-shadow: 0 8px 25px rgba(32, 25, 70, 0.04);
+  transition: 0.3s ease;
+  position: relative;
+}
+
+#ourcourses li::before {
+  content: "✦";
+  display: block;
+  color: var(--primary);
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+#ourcourses li:hover {
+  transform: translateY(-8px);
+  border-color: var(--secondary);
+  box-shadow: 0 15px 35px rgba(70, 45, 150, 0.12);
+}
+
+
+/* 7. LEARNING PROCESS */
+#process {
+  background: var(--white);
+}
+
+#process h2 {
+  text-align: center;
+}
+
+#process ul {
+  list-style: none;
+  max-width: 850px;
+  margin: 0 auto 30px;
+}
+
+#process ul li {
+  text-align: center;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+#process ol {
+  max-width: 850px;
+  margin: 0 auto;
+  padding-left: 25px;
+}
+
+#process ol li {
+  padding: 18px 20px;
+  margin-bottom: 12px;
+  background: #f7f5ff;
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  color: var(--text);
+  transition: 0.3s ease;
+}
+
+#process ol li:hover {
+  transform: translateX(6px);
+  background: #eee9ff;
+}
+
+
+/* 8. LEARNING PATHS */
+#paths {
+  background: #f5f3fc;
+}
+
+#paths h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#paths > ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  list-style: none;
+}
+
+#paths > ul > li {
+  padding: 35px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--dark);
+  box-shadow: 0 10px 30px rgba(30, 20, 70, 0.05);
+  transition: 0.3s ease;
+}
+
+#paths > ul > li:hover {
+  transform: translateY(-7px);
+  border-color: var(--secondary);
+}
+
+#paths > ul > li p {
+  margin-top: 15px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+#paths aside {
+  margin-top: 35px;
+  padding: 35px;
+  text-align: center;
+  background: linear-gradient(135deg, #21164b, #7047eb);
+  border-radius: 16px;
+  color: var(--white);
+}
+
+#paths aside p {
+  max-width: 800px;
+  margin: 0 auto 25px;
+  color: #e6dfff;
+}
+
+#paths aside a {
+  display: inline-block;
+  padding: 13px 30px;
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--primary-dark);
+  font-weight: 800;
+}
+
+#paths aside a:hover {
+  transform: translateY(-4px);
+}
+
+
+/* 9. SCHOLARSHIPS */
+#scholarship {
+  background: var(--white);
+}
+
+#scholarship h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#scholarship > p {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  color: var(--muted);
+  line-height: 2;
+  text-align: center;
+}
+
+#scholarship h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  color: var(--dark);
+  margin-top: 35px;
+  margin-bottom: 15px;
+}
+
+#scholarship ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+#scholarship li {
+  padding: 17px 20px;
+  background: #f6f3ff;
+  border-radius: 9px;
+  border-left: 3px solid var(--primary);
+  color: var(--text);
+}
+
+#scholarship li::before {
+  content: "✓";
+  color: var(--primary);
+  font-weight: 800;
+  margin-right: 10px;
+}
+
+
+/* 10. REGISTRATION FORM */
+#register {
+  background:
+    radial-gradient(circle at 90% 10%, rgba(167, 139, 250, 0.2), transparent 30%),
+    linear-gradient(135deg, #101126, #21164b);
+}
+
+#register h2 {
+  text-align: center;
+  color: var(--white);
+  margin-bottom: 40px;
+}
+
+#register form {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+  background: var(--white);
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+#register label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: var(--dark);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#register input,
+#register select,
+#register textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #dedbea;
+  border-radius: 8px;
+  background: #faf9fd;
+  color: var(--text);
+  outline: none;
+  transition: 0.3s ease;
+}
+
+#register input:focus,
+#register select:focus,
+#register textarea:focus {
+  border-color: var(--primary);
+  background: var(--white);
+  box-shadow: 0 0 0 4px rgba(112, 71, 235, 0.1);
+}
+
+#register textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+#register form a {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+#register form a:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+#register button {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  background: var(--gradient);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-weight: 800;
+  transition: 0.3s ease;
+}
+
+#register button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(112, 71, 235, 0.3);
+}
+
+
+/* 11. CONTACT SECTION */
+#support {
+  background: #f7f6fc;
+  text-align: center;
+}
+
+#support h2 {
+  margin-bottom: 35px;
+}
+
+#support p {
+  margin: 15px auto;
+  color: var(--muted);
+}
+
+#support p a {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+#support p a:hover {
+  text-decoration: underline;
+}
+
+#support > a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  color: var(--white);
+  background: #1d9b5c;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+#support > a:hover {
+  background: #137846;
+  transform: translateY(-4px);
+}
+
+
+/* 12. FAQ SECTION */
+#faq {
+  background: var(--white);
+}
+
+#faq h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#faq details {
+  max-width: 850px;
+  margin: 15px auto;
+  padding: 20px 25px;
+  background: #f7f5ff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+#faq details[open] {
+  border-color: var(--primary);
+  background: #f3efff;
+}
+
+#faq summary {
+  color: var(--dark);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 30px;
+}
+
+#faq summary::-webkit-details-marker {
+  display: none;
+}
+
+#faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: -5px;
+  color: var(--primary);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+#faq details[open] summary::after {
+  content: "−";
+}
+
+#faq details p {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #e2dcf5;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+
+/* 13. FOOTER */
+footer {
+  padding: 35px 8%;
+  text-align: center;
+  background: var(--dark);
+  color: #c9c5dc;
+}
+
+footer p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+footer p:first-child {
+  color: var(--white);
+  font-weight: 700;
+}
+
+footer p:last-child {
+  color: var(--secondary);
+  letter-spacing: 1px;
+}
+
+
+/* 14. RESPONSIVE DESIGN - TABLETS */
+@media (max-width: 900px) {
+
+  section {
+    padding: 80px 6%;
+  }
+
+  header {
+    padding: 18px 6%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  header nav {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  #ourcourses ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* 15. RESPONSIVE DESIGN - MOBILE */
+@media (max-width: 600px) {
+
+  section {
+    padding: 65px 6%;
+  }
+
+  header {
+    padding: 18px 5%;
+  }
+
+  header p {
+    font-size: 21px;
+  }
+
+  header nav {
+    gap: 12px 17px;
+  }
+
+  header nav a {
+    font-size: 12px;
+  }
+
+  #home {
+    min-height: 550px;
+  }
+
+  #home h1 {
+    font-size: 43px;
+  }
+
+  #home p {
+    font-size: 15px;
+  }
+
+  #aboutus aside {
+    padding: 25px 20px;
+  }
+
+  #ourcourses ul,
+  #paths > ul,
+  #scholarship ul {
+    grid-template-columns: 1fr;
+  }
+
+  #ourcourses li {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  #paths > ul > li {
+    padding: 27px;
+  }
+
+  #register form {
+    padding: 25px 20px;
+  }
+
+  #faq details {
+    padding: 18px;
+  }
+
+  footer {
+    padding: 30px 5%;
+  }
+
+}
+
+
+/* 16. REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+
+}
